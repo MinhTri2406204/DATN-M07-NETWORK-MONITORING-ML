@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment and local data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated project artifacts
+report/images/*.png
+dataset/generated/*
+!dataset/generated/.gitkeep
+# AI & Dataset
+collector/network_dataset.json
+collector/train/
+*.joblib
+!ai/models/scenario_random_forest.joblib
+!ai/models/attack_random_forest.joblib
+*_metrics.json
+*_report.md
+sample_ai_prediction_output.json
